@@ -4,7 +4,7 @@ SmartBin+ is an IoT-based waste-management project designed to monitor waste-bin
 
 ## Project repository
 
-[View the SmartBin+ source code on GitHub](https://github.com/awesomeizing/SmartBin-)
+[View the SmartBin+ source code on GitHub](https://github.com/awesomeizing/SmartBin)
 
 ## Technology and components
 
@@ -20,8 +20,8 @@ SmartBin+ is an IoT-based waste-management project designed to monitor waste-bin
 2. Clone the repository:
 
    ```bash
-   git clone https://github.com/awesomeizing/SmartBin-.git
-   cd SmartBin-
+   git clone https://github.com/awesomeizing/SmartBin.git
+   cd SmartBin
    ```
 
 3. Install dependencies using `npm install`.
